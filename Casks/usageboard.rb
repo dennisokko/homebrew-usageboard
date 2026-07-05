@@ -1,6 +1,6 @@
 cask "usageboard" do
-  version "0.1.20"
-  sha256 ""
+  version "0.0.1"
+  sha256 "77d902b3fe7771f8585ec9ff2dc03a39f8b5df292879e6b62abd00f3c94fb887"
 
   url "https://github.com/dennisokko/UsageBoard/releases/download/v#{version}/UsageBoard-#{version}.zip"
   name "UsageBoard"
